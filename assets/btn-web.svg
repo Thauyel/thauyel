@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64"><defs>
+<pattern id="tone" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.5" fill="#000"/></pattern>
+<pattern id="tone2" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#000"/></pattern>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="1.4"/></pattern>
+<linearGradient id="fadeDown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="fadeLeft" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".6" stop-color="#fff"/></linearGradient>
+</defs>
+<rect x="10" y="10" width="226" height="50" fill="#000"/>
+<rect x="3" y="3" width="226" height="50" fill="#fff" stroke="#000" stroke-width="4"/>
+<rect x="3" y="3" width="226" height="50" fill="url(#tone2)" opacity=".18"/>
+<text x="20" y="30" font-family="Impact, 'Anton', 'Arial Black', 'Helvetica Neue', sans-serif" font-size="20" letter-spacing="1.5">THAUYEL.COM</text>
+<text x="20" y="46" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11">personal site</text>
+<path d="M196,22 l14,14 M196,36 l14,-14 m0,0 v10 m0,-10 h-10" stroke="#000" stroke-width="3" fill="none" transform="rotate(45 203 29)"/></svg>
