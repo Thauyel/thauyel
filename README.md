@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Manga-style profile header: Thau (Atacan), architect, engineer, 3D designer and hobbyist developer in Italy" />
+  <img src="assets/header-v2.svg" width="100%" alt="Manga-style profile header: Thau (Atacan), architect, engineer, 3D designer and hobbyist developer in Italy" />
 </p>
 
 <p align="center">
